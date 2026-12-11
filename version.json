@@ -1,7 +1,7 @@
 {
-    "versionCode":  29,
-    "versionName":  "0.9.8",
-    "apkUrl":  "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.9.8.apk",
-    "sha256":  "ed07cb2bed0b2462ea426a39c8b2665446c06b728137373801d93ffa6f975484",
-    "notes":  "修复预约签名校验失败：nonce/Content-Length/自动重试"
+    "versionCode":  30,
+    "versionName":  "0.9.9",
+    "apkUrl":  "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.9.9.apk",
+    "sha256":  "e74a53dd4051e2803484a3c8dff4e0cbd30128e935c8c05b2a06600744ba1fc9",
+    "notes":  "修复签名密钥 sUPWiSDoM.GOverNANce；时段改为 HH:mm，官方请求校验一致"
 }
