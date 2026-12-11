@@ -1,7 +1,7 @@
 {
-    "versionCode":  28,
-    "versionName":  "0.9.7",
-    "apkUrl":  "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.9.7.apk",
-    "sha256":  "dc15dce902beea3e098c1eb832e1f03313eb09f6ebdd7919db4c6ea899e67e9d",
-    "notes":  "校车停止按钮复用为清空待选；场馆其他使用人搜索勾选"
+    "versionCode":  29,
+    "versionName":  "0.9.8",
+    "apkUrl":  "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.9.8.apk",
+    "sha256":  "ed07cb2bed0b2462ea426a39c8b2665446c06b728137373801d93ffa6f975484",
+    "notes":  "修复预约签名校验失败：nonce/Content-Length/自动重试"
 }
