@@ -1,7 +1,7 @@
 {
-    "versionCode":  25,
-    "versionName":  "0.9.4",
-    "apkUrl":  "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.9.4.apk",
-    "sha256":  "6b5ba34445b77766f153bf60042e71528a5b049f18cd050a4ac55206e3ca76fa",
-    "notes":  "场馆默认按时间汇总10片场地；预约/监控自动挑可用场地"
+    "versionCode":  26,
+    "versionName":  "0.9.5",
+    "apkUrl":  "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.9.5.apk",
+    "sha256":  "8081e6bf174e54e6fbd556c6aa0a6388e0c14a90870bead0437f16b2acbb52e7",
+    "notes":  "场馆支持其他使用人（学号解析）；使用人数自动=人数+1；优先长安场地"
 }
