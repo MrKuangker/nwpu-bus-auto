@@ -1,7 +1,7 @@
 {
-    "versionCode":  23,
-    "versionName":  "0.9.2",
-    "apkUrl":  "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.9.2.apk",
-    "sha256":  "01c5aa4e6cc341ac76743475cce5113c0d516cf57fd73610dd4d8aa4cf8d63f4",
-    "notes":  "新增翱翔体育馆羽毛球场预约与监控（按真实场地名/地址匹配）"
+    "versionCode":  24,
+    "versionName":  "0.9.3",
+    "apkUrl":  "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.9.3.apk",
+    "sha256":  "419686bc77dfb0bdf10f09a8ebec71873ff85065b89cd6caf756cce3de03603b",
+    "notes":  "修复场地发现：精确匹配翱翔体育馆、增加项目/关键词兜底"
 }
