@@ -1,7 +1,7 @@
 {
-    "versionCode": 33,
-    "versionName": "0.10.2",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.2.apk",
-    "sha256": "21edf8318814b1bbc855320908127d54408f94cf526ed7fc2f6c4e906cc3b8d1",
-    "notes": "羽毛球监控无需闹钟权限。等待放场期间不轮询，预约成功自动停止，前台弹窗、后台通知。请允许场馆预约提醒。"
+    "versionCode": 34,
+    "versionName": "0.10.3",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.3.apk",
+    "sha256": "b59fe55e412bbb799a9216f51bc8807a4fa9b8855918da0c4e6552a5d5594f65",
+    "notes": "修复校车和羽毛球页面导航栏占满屏幕、标签竖排截断及正文和底栏不可见的问题。请直接覆盖安装。"
 }
