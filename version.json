@@ -1,7 +1,7 @@
 {
-    "versionCode":  30,
-    "versionName":  "0.9.9",
-    "apkUrl":  "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.9.9.apk",
-    "sha256":  "e74a53dd4051e2803484a3c8dff4e0cbd30128e935c8c05b2a06600744ba1fc9",
-    "notes":  "修复签名密钥 sUPWiSDoM.GOverNANce；时段改为 HH:mm，官方请求校验一致"
+    "versionCode": 31,
+    "versionName": "0.10.0",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.0.apk",
+    "sha256": "2629b41dc1b6904c55b736f3236fd9c844a9ad413181cb9266bd9df3755cd73e",
+    "notes": "蓝白新版，顶部切换校车和羽毛球。校车支持查看、移除和清空跨日期已选班次，停止监控保留选择。羽毛球实时显示可连打场地，修复连续时段监控。"
 }
