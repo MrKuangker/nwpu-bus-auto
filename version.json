@@ -1,7 +1,7 @@
 {
-    "versionCode": 38,
-    "versionName": "0.10.7",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.7.apk",
-    "sha256": "8a584d5ebf70692b03dec8288e0f0be688b90eefb334f9537fb89fb489ea6690",
-    "notes": "校车按班次分阶段监控，启动时核对放票时间，放票前一分钟开始查票，已满班次继续查退票。底栏显示查票和等待数量。"
+    "versionCode": 39,
+    "versionName": "0.10.8",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.8.apk",
+    "sha256": "8e0b74dc43e229a99ccd83ef34c563d2f83160e58beef5f41d8b6f6a7c27651d",
+    "notes": "校车助手更名为工大随约，启用航线坐标图标。修复检查更新首次弹窗消失的问题。直接覆盖安装，保留原有数据。"
 }

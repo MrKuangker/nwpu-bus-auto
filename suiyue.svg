@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100">
+<title>航线坐标</title>
+<defs><linearGradient id="bgE" x1="0" y1="0" x2="0.4" y2="1"><stop stop-color="#1cbde1"/><stop offset="1" stop-color="#1256c7"/></linearGradient></defs>
+<rect width="100" height="100" rx="23" fill="url(#bgE)"/>
+<path fill="white" fill-rule="evenodd" d="M50 16C32 16 20 29 20 45Q20 61 46 83Q50 86 54 83Q80 61 80 45C80 29 68 16 50 16ZM32 44L67 30L55 64L48 51L59 38L45 48Z"/>
+</svg>
