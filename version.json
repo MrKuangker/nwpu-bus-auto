@@ -1,7 +1,7 @@
 {
-    "versionCode": 35,
-    "versionName": "0.10.4",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.4.apk",
-    "sha256": "afeb0f517f0b7f5d2d16d64030a2c16c05eb11cc4ca446291835d756c12f7436",
-    "notes": "校车班次列表用绿色标出“可预约”，红色标出“已满”。选中后仍保留状态颜色。"
+    "versionCode": 36,
+    "versionName": "0.10.5",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.5.apk",
+    "sha256": "2c765fbf37320149afc91d7aa4febe4048f79360139ad477039376d7fed15542",
+    "notes": "清空待选、取消预约、预约提醒等弹窗和底部面板统一为圆角。校车可预约显示绿色，已满显示红色。"
 }
