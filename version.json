@@ -1,7 +1,7 @@
 {
-    "versionCode": 31,
-    "versionName": "0.10.0",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.0.apk",
-    "sha256": "2629b41dc1b6904c55b736f3236fd9c844a9ad413181cb9266bd9df3755cd73e",
-    "notes": "蓝白新版，顶部切换校车和羽毛球。校车支持查看、移除和清空跨日期已选班次，停止监控保留选择。羽毛球实时显示可连打场地，修复连续时段监控。"
+    "versionCode": 32,
+    "versionName": "0.10.1",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.1.apk",
+    "sha256": "3e6b4ed62f4cc5c0e6c18401bd8fef6b5b2a953e7d50b567c3747a60d37fe044",
+    "notes": "羽毛球定时监控：预约日前第 3 天 22:59 启动，23:00 开放后按整段余量尝试预约。等待期间不轮询，已开放时立即监控。首次定时请按提示允许闹钟和提醒。"
 }
