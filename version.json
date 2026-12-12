@@ -1,7 +1,7 @@
 {
-    "versionCode": 34,
-    "versionName": "0.10.3",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.3.apk",
-    "sha256": "b59fe55e412bbb799a9216f51bc8807a4fa9b8855918da0c4e6552a5d5594f65",
-    "notes": "修复校车和羽毛球页面导航栏占满屏幕、标签竖排截断及正文和底栏不可见的问题。请直接覆盖安装。"
+    "versionCode": 35,
+    "versionName": "0.10.4",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.4.apk",
+    "sha256": "afeb0f517f0b7f5d2d16d64030a2c16c05eb11cc4ca446291835d756c12f7436",
+    "notes": "校车班次列表用绿色标出“可预约”，红色标出“已满”。选中后仍保留状态颜色。"
 }
