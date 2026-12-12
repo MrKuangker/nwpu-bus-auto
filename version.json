@@ -1,7 +1,7 @@
 {
-    "versionCode": 36,
-    "versionName": "0.10.5",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.5.apk",
-    "sha256": "2c765fbf37320149afc91d7aa4febe4048f79360139ad477039376d7fed15542",
-    "notes": "清空待选、取消预约、预约提醒等弹窗和底部面板统一为圆角。校车可预约显示绿色，已满显示红色。"
+    "versionCode": 37,
+    "versionName": "0.10.6",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.6.apk",
+    "sha256": "a2ba4567ee49dd4de50f55eaf027e25e3081cd26f9aa598044e95e6733699e12",
+    "notes": "羽毛球可提前选择未来日期。放场当天 22:59 开始持续监控，23:00 起核对实际余量并尝试预约。校车清空按钮与开始监控拉开间距。"
 }
