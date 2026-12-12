@@ -1,7 +1,7 @@
 {
-    "versionCode": 32,
-    "versionName": "0.10.1",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.1.apk",
-    "sha256": "3e6b4ed62f4cc5c0e6c18401bd8fef6b5b2a953e7d50b567c3747a60d37fe044",
-    "notes": "羽毛球定时监控：预约日前第 3 天 22:59 启动，23:00 开放后按整段余量尝试预约。等待期间不轮询，已开放时立即监控。首次定时请按提示允许闹钟和提醒。"
+    "versionCode": 33,
+    "versionName": "0.10.2",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.2.apk",
+    "sha256": "21edf8318814b1bbc855320908127d54408f94cf526ed7fc2f6c4e906cc3b8d1",
+    "notes": "羽毛球监控无需闹钟权限。等待放场期间不轮询，预约成功自动停止，前台弹窗、后台通知。请允许场馆预约提醒。"
 }
