@@ -1,7 +1,7 @@
 {
-    "versionCode": 37,
-    "versionName": "0.10.6",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.6.apk",
-    "sha256": "a2ba4567ee49dd4de50f55eaf027e25e3081cd26f9aa598044e95e6733699e12",
-    "notes": "羽毛球可提前选择未来日期。放场当天 22:59 开始持续监控，23:00 起核对实际余量并尝试预约。校车清空按钮与开始监控拉开间距。"
+    "versionCode": 38,
+    "versionName": "0.10.7",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.7.apk",
+    "sha256": "8a584d5ebf70692b03dec8288e0f0be688b90eefb334f9537fb89fb489ea6690",
+    "notes": "校车按班次分阶段监控，启动时核对放票时间，放票前一分钟开始查票，已满班次继续查退票。底栏显示查票和等待数量。"
 }
