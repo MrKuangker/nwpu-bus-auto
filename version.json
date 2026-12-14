@@ -1,7 +1,7 @@
 {
-    "versionCode": 39,
-    "versionName": "0.10.8",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.8.apk",
-    "sha256": "8e0b74dc43e229a99ccd83ef34c563d2f83160e58beef5f41d8b6f6a7c27651d",
-    "notes": "校车助手更名为工大随约，启用航线坐标图标。修复检查更新首次弹窗消失的问题。直接覆盖安装，保留原有数据。"
+    "versionCode": 40,
+    "versionName": "0.10.9",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.9.apk",
+    "sha256": "5230772d2a3d88215189d58397783531a662e4ac1664f34423fa8f5e401b4c87",
+    "notes": "保留校车自动验证。失败后可手动登录翱翔门户，在门户中打开校车预约，再点“已登录，返回验证”。新增新设备登录提示和本机校车账号切换保护。"
 }
