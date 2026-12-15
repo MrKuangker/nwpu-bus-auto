@@ -1,7 +1,7 @@
 {
-    "versionCode": 48,
-    "versionName": "0.10.17",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.17.apk",
-    "sha256": "87b455597cfee0a1489856a2b09c230bf4c2919f50bd8284ff230536aac4db6a",
-    "notes": "校车「更多 → 其他校车账号」新增两个独立登录入口（Android 9 及以上），由本人登录后在学校页面手动预约。主账号可在门户首页返回验证，白屏可查看诊断或用浏览器打开门户。"
+    "versionCode": 49,
+    "versionName": "0.10.18",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.18.apk",
+    "sha256": "5380237d567584274441d0776f5abe8661ba61e177cdc92749c9604fcd9eacc4",
+    "notes": "移除仅支持手动预约的额外校车账号，保留主账号自动监控、门户登录、白屏诊断与浏览器入口。若已登录额外账号，请先退出并清除对应登录再更新。"
 }
