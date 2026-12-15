@@ -1,7 +1,7 @@
 {
-    "versionCode": 43,
-    "versionName": "0.10.12",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.12.apk",
-    "sha256": "6756c29c01654a1ef55e5c589f7f5a30791db1645157c5e08582b06e160ea04e",
-    "notes": "检查更新弹窗测试版。功能与 v0.10.11 相同。"
+    "versionCode": 44,
+    "versionName": "0.10.13",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.13.apk",
+    "sha256": "2e22eb6bfd2d1f54f13eee917250ffd7fc5a25646924ccfe5fa37aa8862cde52",
+    "notes": "羽毛球「更多」新增「通知与后台权限」，可查看场馆预约提醒和监控服务的通知状态，支持发送本机测试通知。"
 }
