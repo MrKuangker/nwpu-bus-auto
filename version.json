@@ -1,7 +1,7 @@
 {
-    "versionCode": 42,
-    "versionName": "0.10.11",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.11.apk",
-    "sha256": "8c7af5912712b95c7a236bef7c7593637eba1512db2c21e15a581af84ec30550",
-    "notes": "修复首次检查更新时弹窗一闪消失的问题。检查进度、结果和下载按钮直接在「更多」原窗口显示。"
+    "versionCode": 43,
+    "versionName": "0.10.12",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.12.apk",
+    "sha256": "6756c29c01654a1ef55e5c589f7f5a30791db1645157c5e08582b06e160ea04e",
+    "notes": "检查更新弹窗测试版。功能与 v0.10.11 相同。"
 }
