@@ -1,7 +1,7 @@
 {
-    "versionCode": 41,
-    "versionName": "0.10.10",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.10.apk",
-    "sha256": "e00ce064a29b6efba748251d8087e3e517778d48f7b7dae1f7b266c488789c51",
-    "notes": "羽毛球页右上角新增「订单」，可按已通过、待审批、未通过、已取消查看场馆预约，支持刷新和翻页。账号入口在「更多 → 账号与登录」。"
+    "versionCode": 42,
+    "versionName": "0.10.11",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.11.apk",
+    "sha256": "8c7af5912712b95c7a236bef7c7593637eba1512db2c21e15a581af84ec30550",
+    "notes": "修复首次检查更新时弹窗一闪消失的问题。检查进度、结果和下载按钮直接在「更多」原窗口显示。"
 }
