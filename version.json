@@ -1,7 +1,7 @@
 {
-    "versionCode": 49,
-    "versionName": "0.10.18",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.18.apk",
-    "sha256": "5380237d567584274441d0776f5abe8661ba61e177cdc92749c9604fcd9eacc4",
-    "notes": "移除仅支持手动预约的额外校车账号，保留主账号自动监控、门户登录、白屏诊断与浏览器入口。若已登录额外账号，请先退出并清除对应登录再更新。"
+    "versionCode": 50,
+    "versionName": "0.10.19",
+    "notes": "校车锁座成功或确认已有预约后，自动移除对应班次。从最近任务划掉应用后，重新打开会清空已选班次。若监控仍在运行，本轮结束后清空。已有订单和待支付订单不受影响。",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.19.apk",
+    "sha256": "0314a6d48c175c7e7bfa907b411078e6725562d0f43fb51a615a202736ba554b"
 }
