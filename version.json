@@ -1,7 +1,7 @@
 {
-    "versionCode": 50,
-    "versionName": "0.10.19",
-    "notes": "校车锁座成功或确认已有预约后，自动移除对应班次。从最近任务划掉应用后，重新打开会清空已选班次。若监控仍在运行，本轮结束后清空。已有订单和待支付订单不受影响。",
-    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.19.apk",
-    "sha256": "0314a6d48c175c7e7bfa907b411078e6725562d0f43fb51a615a202736ba554b"
+    "versionCode": 51,
+    "versionName": "0.10.20",
+    "notes": "修复校车人数超过上限仍显示可预约的问题。达到或超过上限的班次统一显示「已满」，可继续监控退票。有余位且学校允许预约后才会尝试锁座。",
+    "apkUrl": "https://mrkuangker.github.io/nwpu-bus-auto/bus-auto-v0.10.20.apk",
+    "sha256": "1ac90279161d055e860c0b723f220e928cfe20c3ce3c0725c2c873a719134b76"
 }
